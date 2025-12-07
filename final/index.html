@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Famous U.S. Landmarks</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="wrapper">
+    <header>
+      <h1>Famous Landmarks of the United States</h1>
+      <p>Discover the most iconic monuments and historical places that represent the spirit of America 🇺🇸</p>
+    </header>
+
+    <div class="two-col">
+      <aside>
+        <nav aria-label="Primary navigation">
+          <ul class="nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="landmarks/statue-of-liberty/index.html">Statue of Liberty</a></li>
+            <li><a href="landmarks/mount-rushmore/index.html">Mount Rushmore</a></li>
+            <li><a href="landmarks/lincoln-memorial/index.html">Lincoln Memorial</a></li>
+            <li><a href="landmarks/gateway-arch/index.html">Gateway Arch</a></li>
+            <li><a href="landmarks/golden-gate-bridge/index.html">Golden Gate Bridge</a></li>
+            <li><a href="landmarks/independence-hall/index.html">Independence Hall</a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <main>
+        <section class="gallery">
+          <div class="landmark">
+            <img src="images/liberty.webp" alt="Statue of Liberty">
+            <a href="landmarks/statue-of-liberty/index.html">Statue of Liberty</a>
+          </div>
+
+          <div class="landmark">
+            <img src="images/rushmore.webp" alt="Mount Rushmore">
+            <a href="landmarks/mount-rushmore/index.html">Mount Rushmore</a>
+          </div>
+
+          <div class="landmark">
+            <img src="images/lincoln.webp" alt="Lincoln Memorial">
+            <a href="landmarks/lincoln-memorial/index.html">Lincoln Memorial</a>
+          </div>
+
+          <div class="landmark">
+            <img src="images/arch.webp" alt="Gateway Arch">
+            <a href="landmarks/gateway-arch/index.html">Gateway Arch</a>
+          </div>
+
+          <div class="landmark">
+            <img src="images/golden_gate.webp" alt="Golden Gate Bridge">
+            <a href="landmarks/golden-gate-bridge/index.html">Golden Gate Bridge</a>
+          </div>
+
+          <div class="landmark">
+            <img src="images/independence.webp" alt="Independence Hall">
+            <a href="landmarks/independence-hall/index.html">Independence Hall</a>
+          </div>
+        </section>
+
+        <section class="facts">
+          <h2>Quick Facts</h2>
+          <table class="data">
+            <thead>
+              <tr><th>Landmark</th><th>Location</th><th>Year</th><th>Height</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Statue of Liberty</td><td>New York</td><td>1886</td><td>93 m</td></tr>
+              <tr><td>Mount Rushmore</td><td>South Dakota</td><td>1941</td><td>18 m (faces)</td></tr>
+              <tr><td>Lincoln Memorial</td><td>Washington, D.C.</td><td>1922</td><td>30 m</td></tr>
+              <tr><td>Gateway Arch</td><td>Missouri</td><td>1965</td><td>192 m</td></tr>
+              <tr><td>Golden Gate Bridge</td><td>California</td><td>1937</td><td>227 m</td></tr>
+              <tr><td>Independence Hall</td><td>Pennsylvania</td><td>1753</td><td>55 m</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section class="contact">
+          <h2>Plan Your Visit</h2>
+          <form action="https://webdevbasics.net/scripts/demo.php" method="post">
+            <fieldset>
+              <legend>Contact Form</legend>
+              <label>Full Name: <input type="text" name="name" required></label>
+              <label>Email: <input type="email" name="email" required></label>
+              <label>Landmark:
+                <select name="landmark">
+                  <option>Statue of Liberty</option>
+                  <option>Mount Rushmore</option>
+                  <option>Lincoln Memorial</option>
+                  <option>Gateway Arch</option>
+                  <option>Golden Gate Bridge</option>
+                  <option>Independence Hall</option>
+                </select>
+              </label>
+              <label>Message:<textarea name="message" rows="4"></textarea></label>
+              <button type="submit">Send</button>
+            </fieldset>
+          </form>
+        </section>
+      </main>
+    </div>
+
+    <footer>
+      <p>Copyright &copy; 2025 - Michael Ortega Perezguerrero</p>
+    </footer>
+  </div>
+</body>
+</html>
